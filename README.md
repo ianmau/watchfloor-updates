@@ -8,4 +8,4 @@ Latest Android build of Watchfloor: **1.0.5**.
 
 Watchfloor is a news ticker for cyber security, military, top news and world weather. Android 8.0 or later. Open the downloaded file to install; Android will ask you to allow installs from your browser the first time. The app tells you when a newer version is ready.
 
-The Watchfloor app reads `version.json` here to offer one-tap updates. This repo holds only the newest build; history is not kept.
+The Watchfloor app reads `version.json` here to offer one-tap updates. Only the newest build is offered here.
