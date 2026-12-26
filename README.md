@@ -1,8 +1,8 @@
 # Watchfloor updates
 
-_Updated 2026-12-19T23:16:21Z by tools/publish_update.sh (Claude Opus 5.5)._
+_Updated 2026-12-26T08:57:00Z by tools/publish_update.sh (Claude Opus 5.5)._
 
-Latest Android build of Watchfloor: **1.0.5**.
+Latest Android build of Watchfloor: **1.0.6**.
 
 **Download:** https://raw.githubusercontent.com/ianmau/watchfloor-updates/main/Watchfloor.apk (always the latest version)
 
